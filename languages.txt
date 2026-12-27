@@ -1,0 +1,13 @@
+﻿English
+Tamil
+தமிழ்
+Hindi
+हिन्दी
+Japanese
+日本語
+Chinese
+中文
+Arabic
+العربية
+French
+Français
